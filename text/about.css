@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e6e6e6;
+  color: #111;
+  text-align: center;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  border: 2px solid #111;
+  display: inline-block;
+  padding: 8px 20px;
+  margin: 40px auto 20px;
+  letter-spacing: 2px;
+}
+
+/* About section */
+.about-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 30px auto;
+  flex-wrap: wrap;
+  max-width: 1000px;
+}
+
+.about-box {
+  background: transparent;
+  padding: 20px;
+  width: 250px;
+}
+
+.about-box h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.about-box p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Skills section */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 30px auto;
+  flex-wrap: wrap;
+}
+
+.skill-box {
+  background: #d9d9d9;
+  padding: 30px;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+}
+
+.skill-box p {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Learning tools */
+.learning h2 {
+  margin-top: 50px;
+  font-size: 22px;
+}
+
+.tools {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 30px auto;
+  max-width: 1000px;
+}
+
+.tool {
+  text-align: center;
+}
+
+.tool img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.tool p {
+  font-size: 14px;
+  font-weight: bold;
+}
+nav
+{
+    display: flex;
+    justify-content: flex-end;
+     gap: 30px;
+     position: absolute;
+     top: 10px;
+     right: 40px;
+     border: 2px solid;
+     background-color: black;
+     border-radius: 30px;
+     
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 30px 20px;
+  background: #0a0a0a;
+}
+
+.back-to-top {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.socials {
+  margin: 15px 0;
+}
+
+.socials a {
+  color: #fff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #1db954;
+}
+
+footer .copyright {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 15px;
+}

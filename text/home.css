@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+   background: #000000;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.left {
+  background: #c4c4c4;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px;
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+ 
+}
+
+.left .logo {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.left h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.left h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.left .title {
+  color: #666;
+  font-weight: 600;
+}
+
+.left .subtitle {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+
+.socials a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  background: #eee;
+  padding: 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: black;
+  color: white;
+}
+
+.right {
+  background: black;
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  position: absolute;
+  top: 30px;
+  right: 40px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.contact-btn {
+  background: white;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.profile-pic {
+  margin-top: 100px;
+  border-radius: 50% 50% 0 0;
+  overflow: hidden;
+  width: 300px;
+  height: 350px;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 30px 20px;
+  background: #0a0a0a;
+}
+
+.back-to-top {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.socials {
+  margin: 15px 0;
+}
+
+.socials a {
+  color: #fff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #1db954;
+}
+
+footer .copyright {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 15px;
+}
+

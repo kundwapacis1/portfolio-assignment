@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0
+}
+.pagination {
+    text-align: center;
+}
+.pagination a{
+    text-decoration: none;
+    color: black;
+    padding: 8px 10px;
+}
+.pagination a.active {
+    background-color: #a82066;
+ color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.pagination a:hover:not(.active){
+    background-color: #ddd;
+    border-radius: 5px;
+}
+
+.container {
+    display:flex;
+    width: 100%;
+}
